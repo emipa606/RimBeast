@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- TO DO: Setup so that when butchered, feather raptors drop feather raptor feathers -->
   <FortTurtle.label>fort turtle</FortTurtle.label>
@@ -27,12 +27,6 @@
   <FortTurtle.labelFemalePlural>female fort turtles</FortTurtle.labelFemalePlural>
   <FRaptor.label>raptor</FRaptor.label>
   <FRaptor.labelPlural>raptors</FRaptor.labelPlural>
-  <FRaptor.lifeStages.0.label>baby raptor</FRaptor.lifeStages.0.label>
-  <FRaptor.lifeStages.0.labelPlural>baby raptors</FRaptor.lifeStages.0.labelPlural>
-  <FRaptor.lifeStages.0.labelMale>male baby raptor</FRaptor.lifeStages.0.labelMale>
-  <FRaptor.lifeStages.0.labelMalePlural>male baby raptors</FRaptor.lifeStages.0.labelMalePlural>
-  <FRaptor.lifeStages.0.labelFemale>female baby raptor</FRaptor.lifeStages.0.labelFemale>
-  <FRaptor.lifeStages.0.labelFemalePlural>female baby raptors</FRaptor.lifeStages.0.labelFemalePlural>
   <FRaptor.lifeStages.1.label>raptor</FRaptor.lifeStages.1.label>
   <FRaptor.lifeStages.1.labelPlural>raptor</FRaptor.lifeStages.1.labelPlural>
   <FRaptor.lifeStages.1.labelMale>male raptor</FRaptor.lifeStages.1.labelMale>
